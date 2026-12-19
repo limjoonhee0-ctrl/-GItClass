@@ -1,4 +1,6 @@
 #include <stdio.h>
 
 int main(){
-    print("Hi GitHub! !")
+    printf("Hi GitHub! !");
+    return 0;
+}
